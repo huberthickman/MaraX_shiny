@@ -422,7 +422,7 @@ Developed with assistance from [Claude](https://claude.ai).
 
 ## License
 
-Released under the [MIT License](LICENSE). Copyright (c) 2026 Hubert Hickman.
+Released under the [MIT License](LICENSE). Copyright (c) 2026-2027 Hubert Hickman.
 
 Lelit and MaraX are trademarks of their respective owners. This is an independent
 hobby project, not affiliated with or endorsed by Lelit.
